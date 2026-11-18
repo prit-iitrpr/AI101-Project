@@ -12,7 +12,7 @@ Predicts a vehicle's CO2 emissions (g/km) from its power, weight, fuel type, gea
 |---|---|---|---|
 | Ishaan Shetye | 2026MCB1568 | Ishaan-1568 | Documentation lead |
 | Prit Vora | 2026AIB1097 | prit-iitrpr | Execution lead |
-| Ashish Meena | 2026ESB1473 | 2026esb1472-star | PPT lead |
+| Ashish Meena | 2026ESB1473 | 2026esb1473-star | PPT lead |
 | Geetansh Verma | 2026EEB1351 | gtansh-08 | Video lead |
 
 *All four members contributed code (see commit history).*
